@@ -1,0 +1,22 @@
+{
+  "name": "Test Workflow",
+  "id": "wf-test-1",
+  "startNodeId": "n1",
+  "nodes": [
+    {
+      "id": "n1",
+      "type": "SCRIPT",
+      "actionName": "log"
+    },
+    {
+      "id": "n2",
+      "type": "END"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "n1",
+      "to": "n2"
+    }
+  ]
+}
